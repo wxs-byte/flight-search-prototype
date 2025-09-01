@@ -1,0 +1,2 @@
+/* Minimal styles to avoid breaking layout - you can add Tailwind in production */
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; padding:0; background:#f8fafc; }
